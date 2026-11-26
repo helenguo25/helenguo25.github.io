@@ -1,0 +1,86 @@
+[
+  {
+    "objectID": "CV.html",
+    "href": "CV.html",
+    "title": "CV",
+    "section": "",
+    "text": "Click here to download my CV."
+  },
+  {
+    "objectID": "Research.html",
+    "href": "Research.html",
+    "title": "Research",
+    "section": "",
+    "text": "My methodological work develops statistical solutions for problems involving unobserved and/or imperfectly measured variables. Much of this work lies at the intersection of causal inference, measurement error, and latent variable models. I really enjoy my research, and feel tremendously lucky to be able to pursue this work.\nI’ve also been involved in a number of applied research collaborations examining real-world treatment outcomes and healthcare resource utilization across a variety of clinical areas including hematology, gastroenterology, and cardiology.\nI’ve highlighted some of the work I’m most proud of below."
+  },
+  {
+    "objectID": "Research.html#first-author-papers",
+    "href": "Research.html#first-author-papers",
+    "title": "Research",
+    "section": "First-Author Papers",
+    "text": "First-Author Papers\n\nFunctional Estimation under Proxy-Based Full-Law Identification.\narXiv (2026).\nI gave a talk on this work at the Center for Causal Inference Seminar at the University of Pennsylvania in September 2026. I will also be giving a talk at the Society for Causal Inference seminar in January 2027 and presenting a poster at the American Causal Inference Conference (ACIC) in Pittsburgh in February 2027. This is definitely a more big-picture work, and will likely form the base of my dissertation as I fill in remaining gaps.\nProximal Causal Inference for Hidden Outcomes.\narXiv (2026).\nI gave a talk on an early version of this work at the Causal Inference Working Group at Johns Hopkins University in October 2025 and then gave a more fleshed-out version at Joint Statistical Meetings (JSM) in August 2026. I also presented a poster for it at ACIC in Salt Lake City in May 2026, which won the Tom Ten Have Early Career Research Honorable Mention. This work is a great example of a new inferential technique I’ve been developing to deal with hidden variables.\nProximal Identification and Estimation in Front-Door Causal Structures with Unobserved Confounding of the Mediator.\nProceedings of the 42nd Conference on Uncertainty in Artificial Intelligence (2026).\nI gave a talk on this paper at the Workshop on Measurement Error and Latent Variables in Baltimore in May 2026 and presented a poster at the Conference on Uncertainty in Artificial Intelligence (UAI) in Amsterdam in August 2026. Alongside the practical consequences of the new methods, I’m particularly proud of the easy-to follow examples and writing for a topic with so many layers.\nOn the Relationship Between Two Proxy Methods for Causal Identification.\nSubmitted to Biometrika Miscellanea (2025-2026).\nI presented a very early version of this work at ACIC in Detroit in May 2025. This project grew out of my efforts to compare key literature pieces at the intersection of causal inference and latent variable models. Writing this piece has helped me uncover some really interesting open questions."
+  },
+  {
+    "objectID": "Research.html#selected-applied-collaborations",
+    "href": "Research.html#selected-applied-collaborations",
+    "title": "Research",
+    "section": "Selected Applied Collaborations",
+    "text": "Selected Applied Collaborations\n\nConsequences of recurrent hyperkalemia for cardiovascular outcomes and mortality in patients with chronic kidney disease.\nJournal of the American College of Cardiology (JACC): Advances (2024).\nReal-world outcomes associated with vonoprazan-based versus proton pump inhibitor-based therapy for Helicobacter pylori infection in Japan.\nTherapeutic Advances in Gastroenterology (2023).\nReal-world comparative effectiveness of acalabrutinib and ibrutinib in patients with chronic lymphocytic leukemia.\nBlood Advances (2023).\nThis was one of my first substantial research collaborations, which I began in my job before my PhD, and was a very rewarding introduction to causal inference and doubly robust estimation via real-world data. The primary inferential goal raised a number of interesting statistical questions from dealing with highly imbalanced treatment arms (due to the more recent approval of acalabrutinib). I led the data work, and was pleasantly surprised by the elegance of the analysis despite the messiness of the real-word data I was working with. This was also my first experience taking the lead in responding to reviewer comments, from which I learned a tremendous amount. In many ways, this project laid the foundation for my subsequent research in causal inference and sparked my enthusiam for real-world data."
+  },
+  {
+    "objectID": "Teaching.html",
+    "href": "Teaching.html",
+    "title": "Teaching",
+    "section": "",
+    "text": "Teaching has been one of the most rewarding aspects of my time in graduate school! My enthusiasm for teaching stems from my undergraduate experience at Pomona College; I feel so fortunate to have learned from wonderful educators across different disciplines. Inspired by them, I try to create a supportive and encouraging environment in settings where I am teaching, so that students feel comfortable engaging with me and one another, asking questions, and developing confidence in their own abilities.\nMy teaching experiences have ranged from introductory and advanced statistics courses to a two-week course on causal inference that I co-designed and co-taught. Most recently, I am designing a semester-long interdisciplinary course, which I will teach independently in Fall 2027. I particularly enjoy teaching in smaller classroom settings, such as lab sessions for introductory public health statistics, where I can engage more closely with individual students in the learning process. I strongly believe that even the most complex concepts can be distilled into ideas that resonate with students at any level, and this belief has been central to my approach to teaching.\nHere’s a brief overview of some of my teaching experiences, as well as exciting new opportunities I have ahead!"
+  },
+  {
+    "objectID": "Teaching.html#gordis-teaching-fellowship-instructor-of-record",
+    "href": "Teaching.html#gordis-teaching-fellowship-instructor-of-record",
+    "title": "Teaching",
+    "section": "2027 Gordis Teaching Fellowship — Instructor of Record",
+    "text": "2027 Gordis Teaching Fellowship — Instructor of Record\nI am excited to be a recipient of the 2027 Gordis Teaching Fellowship, through which I am designing and will teach my own semester-long undergraduate course at Johns Hopkins University in Fall 2027.\nMy course is titled Who Gets What? A Quantitative Exploration of Fairness and the Common Good in Public Health. Drawing on real-world examples, the course will examine quantitative frameworks designed to address the question of who gets what across a range of public health contexts, evaluating their strengths and limitations in advancing fairness and the common good. If you’d like to learn more about the course, I’ve attached a three-minute introductory video I made for my department below."
+  },
+  {
+    "objectID": "Teaching.html#johns-hopkins-university-intersession-instructor-of-record",
+    "href": "Teaching.html#johns-hopkins-university-intersession-instructor-of-record",
+    "title": "Teaching",
+    "section": "Johns Hopkins University Intersession — Instructor of Record",
+    "text": "Johns Hopkins University Intersession — Instructor of Record\nNonparametric Identification of Causal Effects\nWinter 2026, Winter 2027\nI co-designed and co-taught this 2-week course with my colleague Beatrix. It was a lot of fun engaging with students on a topic that we actively research together! I’ve included a brief description below.\nThis course introduces students to modern methods for identifying causal effects in the presence of hidden variables. The first half builds a foundation in causal graphical models, focusing on identifiability and the ID algorithm. The second half explores advanced identification strategies for settings in which causal effects would otherwise be non-identifiable, and introduces fundamental inference techniques. Throughout the course, we draw explicit connections to linear algebra as a framework for understanding many of the problems we encounter. By the end of the course, students will be equipped to reason about causal structures and apply nonparametric identification methods to complex problems."
+  },
+  {
+    "objectID": "Teaching.html#johns-hopkins-university-teaching-assistant",
+    "href": "Teaching.html#johns-hopkins-university-teaching-assistant",
+    "title": "Teaching",
+    "section": "Johns Hopkins University — Teaching Assistant",
+    "text": "Johns Hopkins University — Teaching Assistant\nPublic Health Biostatistics\nFall 2024, Fall 2025, Spring 2026, Fall 2026\nThis is a large introductory statistics course for public health students, which enrolls about 300 students each term. I teach back-to-back lab sessions on Fridays to smaller groups of around 30 students. We work through examples by hand, conduct simulations together in R using Posit Cloud, and discuss the interpretation of statistical results.\nIn this experience, I’ve really enjoyed supporting students while they reason through statistical problems, especially when they are encountering some of these concepts for the first time. Listening to their thought processes has introduced me to so many different ways of making sense of statistical ideas, and has deepened my own understanding of fundamental material."
+  },
+  {
+    "objectID": "Teaching.html#johns-hopkins-bloomberg-school-of-public-health-teaching-assistant",
+    "href": "Teaching.html#johns-hopkins-bloomberg-school-of-public-health-teaching-assistant",
+    "title": "Teaching",
+    "section": "Johns Hopkins Bloomberg School of Public Health — Teaching Assistant",
+    "text": "Johns Hopkins Bloomberg School of Public Health — Teaching Assistant\n\nStatistical Reasoning in Public Health I\nSummer Term 2026\nStatistical Reasoning in Public Health II\nSummer Term 2026\nAdvanced Methods in Biostatistics III \nTerm 3 (Spring 2025)\nAdvanced Methods in Biostatistics IV \nTerm 4 (Spring 2025)"
+  },
+  {
+    "objectID": "Teaching.html#pomona-college-teaching-assistant-and-grader",
+    "href": "Teaching.html#pomona-college-teaching-assistant-and-grader",
+    "title": "Teaching",
+    "section": "Pomona College — Teaching Assistant and Grader",
+    "text": "Pomona College — Teaching Assistant and Grader\n\nIntroduction to Real Analysis — Teaching Assistant\nFall 2019\nVector Calculus — Teaching Assistant\nFall 2018\nLinear Algebra — Grader\nFall 2017"
+  },
+  {
+    "objectID": "Teaching.html#volunteering",
+    "href": "Teaching.html#volunteering",
+    "title": "Teaching",
+    "section": "Volunteering",
+    "text": "Volunteering\nI volunteer as a tutor for local high school students through Building Steps in Baltimore, MD."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Helen Guo",
+    "section": "",
+    "text": "I am Helen Guo, a biostatistics doctoral student in my fourth year at the Johns Hopkins Bloomberg School of Public Health, advised by Ilya Shpitser and Betsy Ogburn. My research develops statistical methods for problems involving unobserved and/or imperfectly measured variables.\nClick here to learn more about my research.\nI love to teach, and am always looking to grow as an educator, inspired by the wonderful educators I encountered during my undergraduate years at Pomona College, where I earned my BA in mathematics.\nClick here to learn more about my teaching.\nInterested in learning more about my professional background/experiences?\nClick here to see my CV.\nOutside of work, I enjoy running and spending time outdoors."
+  }
+]
